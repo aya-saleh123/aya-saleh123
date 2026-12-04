@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:526D82&height=200&section=header&text=Aya%20Saleh&fontSize=48&fontColor=E6EAF5&fontAlignY=38&desc=Building%20things%2C%20breaking%20problems.&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:526D82&height=160&section=header&text=Aya%20Saleh&fontSize=48&fontColor=E6EAF5&fontAlignY=55&animation=fadeIn" width="100%" />
 
 ### Computer & Communications Engineering Student
 **Software Engineering · AI/ML · Competitive Programming**
