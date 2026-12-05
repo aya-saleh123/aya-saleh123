@@ -1,15 +1,10 @@
+ <div align="center">
 
-<!--
-  Aya Saleh | GitHub Profile README
-  Theme: Midnight Navy / Lavender / Soft Teal
--->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:526D82&height=160&section=header&text=Aya%20Saleh&fontSize=48&fontColor=E6EAF5&fontAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:526D82&height=170&section=header&text=Aya%20Saleh&fontSize=52&fontColor=E6EAF5&fontAlignY=55&animation=fadeIn" width="100%" />
 
 ### Computer & Communications Engineering Student
-**Software Engineering · AI/ML · Competitive Programming**
+
+**Software Engineering · Artificial Intelligence · Competitive Programming**
 
 [![GitHub](https://img.shields.io/badge/GitHub-aya--saleh123-181A2A?style=flat-square&logo=github&logoColor=white)](https://github.com/aya-saleh123)
 [![University](https://img.shields.io/badge/Alexandria_University-243B55?style=flat-square&logo=academia&logoColor=white)](https://alexu.edu.eg/)
@@ -25,191 +20,182 @@
 
 Hey! I'm Aya, a third-year Computer and Communications Engineering student at Alexandria University.
 
-I'm interested in the intersection of **software engineering and artificial intelligence**. I enjoy solving algorithmic problems, building full-stack applications, experimenting with machine learning models, and turning ideas into working systems.
+I'm passionate about building things at the intersection of **software engineering and artificial intelligence** — from algorithmic problem-solving and full-stack applications to machine learning models and intelligent systems.
 
-Over the past few years, I've explored everything from competitive programming and web development to predictive modeling, deep learning, NLP, and agentic AI.
+I enjoy learning how things work under the hood, experimenting with new technologies, and turning ideas into practical projects.
 
-- 🎓 B.Sc. in Computer & Communications Engineering — Alexandria University
-- 🧠 Interested in AI/ML, NLP, Computer Vision, and intelligent systems
-- 💻 Competitive programmer with experience in regional programming contests
+- 🎓 Computer & Communications Engineering @ Alexandria University
+- 🧠 Exploring AI/ML, NLP, Computer Vision, and LLMs
+- 💻 Competitive programmer with experience in regional contests
 - 🛠️ Full-stack development with React, Node.js, and databases
-- 🌱 Currently exploring deeper neural networks, NLP, LLMs, and AI-powered applications
-- 🤝 Technical team member, instructor, mentor, and STEM volunteer
+- 🤝 Technical team member, programming instructor, and STEM volunteer
 
 ---
 
-## ✧ Experience & Involvement
+## ✧ Experience
 
-### Samsung Innovation Campus — AI/ML Track
-**AI/ML Trainee | July – October 2026**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Completed an intensive AI and Machine Learning training program covering:
+### Samsung Innovation Campus
+**AI/ML Trainee · 2026**
 
-- Python, NumPy, Pandas, and data preprocessing
-- Exploratory Data Analysis and statistical analysis
-- Data visualization using Matplotlib, Seaborn, Tableau, and Power BI
-- Supervised and unsupervised machine learning
-- Regression, classification, clustering, and dimensionality reduction
-- Time-series forecasting and predictive modeling
-- Neural networks and deep learning
-- Generative AI, RAG, and AI agents
+Completed an intensive AI/ML track covering data analysis, classical machine learning, forecasting, neural networks, and generative AI concepts.
 
-Worked on multiple applied ML projects, including medication demand forecasting and classification.
+</td>
+<td width="50%" valign="top">
 
 ### IEEE Alexandria Student Branch
-**Technical Team Member | January 2026 – Present**
+**Technical Team Member · 2026–Present**
 
-- Participated in technical team activities and educational initiatives.
-- Contributed to organizing and delivering technical sessions.
-- Worked on programming education and technical community activities.
+Contributing to technical activities, educational initiatives, and programming-related community work.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Protons
 **Technical Instructor & Mentor**
 
-- Taught children programming fundamentals through Scratch and Python.
-- Introduced students to web development.
-- Helped students understand programming concepts through practical exercises and projects.
+Teaching programming fundamentals through Scratch, Python, and introductory web development.
+
+</td>
+<td width="50%" valign="top">
 
 ### AleXtreme
 **Competitive Programming Instructor / Admin**
 
-- Participated in competitive programming preparation and educational activities.
-- Worked on contest administration and platform-related features.
-- Contributed to leaderboard generation and contest-scoped clarification functionality.
+Supporting problem-solving preparation, contest administration, and competitive programming platform activities.
 
-### PSC — STEM Volunteering
-**300+ Volunteer Hours**
+</td>
+</tr>
+</table>
 
-Contributed to STEM events and educational activities, including:
-
-- FIRST LEGO League (FLL)
-- RoboFest
-- BASEF
-- ISEF
+**PSC — STEM Volunteering:** 300+ volunteer hours supporting educational events including FLL, RoboFest, BASEF, and ISEF.
 
 ---
 
-## 🏆 Competitions & Achievements
+## 🏆 Achievements
 
-Competitive programming has been a major part of my programming journey.
+<div align="center">
 
-| Competition | Achievement |
-|---|---|
-| ECPC | Qualified for the finals twice |
-| ACPC Girls | Participated |
-| IEEExtreme 2025 | Approximately 4,000th among 8,000 teams |
-| ECPC for Teens 2024 | Honorable Mention — Finals |
-| ACPC Girls 2023 | Honorable Mention |
-| IIOT 2023 | Honorable Mention — Egypt Finals |
+<table>
+<tr>
+<td align="center" width="33%">
 
-### ACM Agentic AI Hackathon
+### 🥈 2nd Place
+**ACM Agentic AI Hackathon**
 
-🥈 **2nd Place — Team Salset RAMA**
+Team Salset RAMA · Meshwarak
 
-Participated in a two-day Agentic AI and prompt engineering bootcamp followed by the hackathon.
+</td>
+<td align="center" width="33%">
 
-Our team developed **Meshwarak**, a government-services platform concept designed to make accessing public services easier.
+### 2× ECPC Finals
+**Egyptian Collegiate Programming Contest**
+
+Qualified twice
+
+</td>
+<td align="center" width="33%">
+
+### 🏅 Honorable Mentions
+**Regional & National Contests**
+
+ECPC for Teens · ACPC Girls · IIOT
+
+</td>
+</tr>
+</table>
+
+**Other participation:** ACPC Girls · IEEExtreme 2025 (approximately 4,000th among 8,000 teams)
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Drug Interaction Prediction
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/drug-interaction-prediction-ml)
+### 🧬 Drug Interaction Prediction
 
-An ML-based drug–drug interaction prediction system combining molecular structures and biomedical text.
+An ML system combining molecular fingerprints, structured features, and biomedical text to predict drug interactions and adverse effects.
 
-**Features:**
-- Drug interaction prediction
-- Adverse effect prediction across 50 labels
+- 50 adverse-effect labels
 - Interaction severity classification
-- PRR (Proportional Reporting Ratio) regression
-- Molecular fingerprints and NLP-based representations
-- FastAPI backend and Streamlit frontend
+- FastAPI prediction endpoints
 
-**Technologies:** Python, Scikit-learn, TensorFlow, NLP, TF-IDF, RDKit, FastAPI, Streamlit.
+**Stack**
 
-### 02. Medication Demand Forecasting
+`Python` `TensorFlow` `Scikit-learn` `NLP` `RDKit` `FastAPI`
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/medication-demand-ml-model)
+[**↗ View Repository**](https://github.com/aya-saleh123/drug-interaction-prediction-ml)
 
-A forecasting and inventory decision-support project aimed at reducing medication stockouts and overstocking.
+</td>
+<td width="50%" valign="top">
 
-**Features:**
-- Time-series demand forecasting
-- Comparison of statistical and ML models
-- Medication inventory classification
-- Forecast evaluation and error analysis
+### 📈 Medication Demand Forecasting
 
-**Models:** Prophet, SARIMA, SARIMAX, Random Forest.
+A forecasting and inventory decision-support project focused on anticipating medication demand and reducing stockouts.
 
-**Result:** Prophet achieved approximately 2.62% MAPE on the project evaluation.
+- Time-series forecasting
+- Statistical and ML model comparison
+- Inventory classification
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn.
+**Stack**
 
-### 03. Meshwarak
+`Python` `Pandas` `Prophet` `SARIMA` `Random Forest`
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/Meshwarak-website-acm-hackathon)
+**Result:** Prophet achieved approximately 2.62% MAPE.
 
-A government-services platform prototype developed during the ACM Agentic AI Hackathon.
+[**↗ View Repository**](https://github.com/aya-saleh123/medication-demand-ml-model)
 
-- Designed to simplify access to government services.
-- Built with React.
-- Developed as part of Team Salset RAMA.
-- Won 2nd place in the hackathon.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** React, JavaScript, HTML, CSS, Agentic AI concepts.
+### 🏛️ Meshwarak
 
-### 04. Mars Ops Colony Simulator
+An Arabic-first government-services platform prototype developed during the ACM Agentic AI Hackathon.
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/mars-ops-colony-simulator)
+- Simplifies access to Egyptian government services
+- Alexandria-focused service information
+- Developed with Team Salset RAMA
+- **2nd place hackathon project**
 
-A Java-based Mars colony management and emergency simulation system.
+**Stack**
 
-Models:
-- Colony personnel and robotic units
-- Facilities and resources
-- Missions and environmental conditions
-- Emergency response scenarios
+`React` `TypeScript` `Vite` `Leaflet` `OpenStreetMap`
 
-**Technologies:** Java, Object-Oriented Programming.
+[**↗ View Repository**](https://github.com/aya-saleh123/Meshwarak-website-acm-hackathon)
 
-### 05. State Reduction — FSM Optimization
+</td>
+<td width="50%" valign="top">
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/state-reduction-react)
+### 💻 AleXtreme
 
-An FSM optimization engine implementing the implication table method for minimizing Mealy and Moore machines.
+A full-stack competitive programming platform designed to support programming contests and their administration.
 
-- State equivalence analysis
-- State minimization
-- Implication method implementation
-- Interactive web interface
+- Contest, problem, team, and submission management
+- Online code execution integration
+- PostgreSQL-backed application
+- Docker-based Judge0 deployment
 
-**Technologies:** React, JavaScript, Python.
+**Stack**
 
-### 06. Employee Management System
+`React` `Node.js` `PostgreSQL` `Docker` `Judge0`
 
-[![Repository](https://img.shields.io/badge/View_Repository-181A2A?style=flat-square&logo=github)](https://github.com/aya-saleh123/employee-management-system)
+[**↗ Explore My Repositories**](https://github.com/aya-saleh123?tab=repositories)
 
-A desktop employee management application built using Java Swing.
-
-- Employee management operations
-- Login and dashboard interface
-- Search, update, and delete functionality
-- Department management
-- Persistent employee data storage
-
-**Technologies:** Java, Swing, Object-Oriented Programming, File Handling.
-
-### 07. React To-Do CRUD Application
-
-A simple CRUD application built with HTML, CSS, and JavaScript.
-
-- Add tasks
-- Edit tasks
-- Delete tasks
-- Display and manage task lists
+</td>
+</tr>
+</table>
 
 ---
 
@@ -217,7 +203,7 @@ A simple CRUD application built with HTML, CSS, and JavaScript.
 
 <div align="center">
 
-### Programming Languages
+**Languages**
 
 ![C++](https://img.shields.io/badge/C++-181A2A?style=for-the-badge&logo=cplusplus&logoColor=9BBCE8)
 ![Python](https://img.shields.io/badge/Python-181A2A?style=for-the-badge&logo=python&logoColor=FFD580)
@@ -226,40 +212,36 @@ A simple CRUD application built with HTML, CSS, and JavaScript.
 ![TypeScript](https://img.shields.io/badge/TypeScript-181A2A?style=for-the-badge&logo=typescript&logoColor=8AB4F8)
 ![SQL](https://img.shields.io/badge/SQL-181A2A?style=for-the-badge&logo=postgresql&logoColor=9BBCE8)
 
-### AI / Machine Learning / Data
+**AI / Machine Learning / Data**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-181A2A?style=for-the-badge&logo=tensorflow&logoColor=FFB36B)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-181A2A?style=for-the-badge&logo=scikitlearn&logoColor=F7B267)
 ![Pandas](https://img.shields.io/badge/Pandas-181A2A?style=for-the-badge&logo=pandas&logoColor=B8A9F5)
 ![NumPy](https://img.shields.io/badge/NumPy-181A2A?style=for-the-badge&logo=numpy&logoColor=9BBCE8)
 ![OpenCV](https://img.shields.io/badge/OpenCV-181A2A?style=for-the-badge&logo=opencv&logoColor=8ED8C5)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-181A2A?style=for-the-badge&logo=plotly&logoColor=9BBCE8)
 
-### Web Development
+**Web Development**
 
 ![React](https://img.shields.io/badge/React-181A2A?style=for-the-badge&logo=react&logoColor=8ED8E8)
 ![Node.js](https://img.shields.io/badge/Node.js-181A2A?style=for-the-badge&logo=nodedotjs&logoColor=8ED8A5)
 ![HTML5](https://img.shields.io/badge/HTML5-181A2A?style=for-the-badge&logo=html5&logoColor=F29B76)
 ![CSS3](https://img.shields.io/badge/CSS3-181A2A?style=for-the-badge&logo=css3&logoColor=8AB4F8)
-![Vite](https://img.shields.io/badge/Vite-181A2A?style=for-the-badge&logo=vite&logoColor=B8A9F5)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181A2A?style=for-the-badge&logo=postgresql&logoColor=9BBCE8)
 ![MySQL](https://img.shields.io/badge/MySQL-181A2A?style=for-the-badge&logo=mysql&logoColor=8ED8E8)
 
-### Tools & Platforms
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-181A2A?style=for-the-badge&logo=git&logoColor=F29B76)
 ![GitHub](https://img.shields.io/badge/GitHub-181A2A?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181A2A?style=for-the-badge&logo=docker&logoColor=8AB4F8)
 ![MATLAB](https://img.shields.io/badge/MATLAB-181A2A?style=for-the-badge&logo=mathworks&logoColor=F7B267)
 ![Power BI](https://img.shields.io/badge/Power_BI-181A2A?style=for-the-badge&logo=powerbi&logoColor=F7DF70)
-![Tableau](https://img.shields.io/badge/Tableau-181A2A?style=for-the-badge&logo=tableau&logoColor=9BBCE8)
-![Jupyter](https://img.shields.io/badge/Jupyter-181A2A?style=for-the-badge&logo=jupyter&logoColor=F7B267)
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -269,20 +251,7 @@ A simple CRUD application built with HTML, CSS, and JavaScript.
 
 <img src="https://streak-stats.demolab.com?user=aya-saleh123&theme=tokyonight&hide_border=true&background=101827&ring=B8C5FF&fire=E8A87C&currStreakLabel=CDD6F4" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aya-saleh123&bg_color=101827&color=CDD6F4&line=8ED8C5&point=B8C5FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-
 </div>
-
----
-
-## ✿ A Little More
-
-Outside of coursework and projects, I enjoy:
-
-- Solving algorithmic problems and exploring new problem-solving techniques.
-- Learning how intelligent systems work under the hood.
-- Teaching programming and helping others discover technology.
-- Exploring new ideas through hackathons and collaborative projects.
 
 ---
 
@@ -292,7 +261,7 @@ Outside of coursework and projects, I enjoy:
 
 *Always learning. Always experimenting. Always building.*
 
-[![GitHub](https://img.shields.io/badge/Explore_my_repositories-243B55?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aya-saleh123?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-243B55?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aya-saleh123?tab=repositories)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:526D82,50:243B55,100:101827&height=100&section=footer" width="100%" />
 
