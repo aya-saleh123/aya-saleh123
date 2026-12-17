@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:526D82&height=170&section=header&text=Aya%20Saleh&fontSize=52&fontColor=E6EAF5&fontAlignY=55&animation=fadeIn" width="100%" />
 
@@ -28,6 +28,7 @@ I enjoy learning how things work under the hood, experimenting with new technolo
 - 🧠 Exploring AI/ML, NLP, Computer Vision, and LLMs
 - 💻 Competitive programmer with experience in regional contests
 - 🛠️ Full-stack development with React, Node.js, and databases
+- 🏆 Two-time hackathon winner
 - 🤝 Technical team member, programming instructor, and STEM volunteer
 
 ---
@@ -86,6 +87,7 @@ Supporting problem-solving preparation, contest administration, and competitive 
 <td align="center" width="33%">
 
 ### 🥈 2nd Place
+
 **ACM Agentic AI Hackathon**
 
 Team Salset RAMA · Meshwarak
@@ -93,26 +95,33 @@ Team Salset RAMA · Meshwarak
 </td>
 <td align="center" width="33%">
 
-### 2× ECPC Finals
-**Egyptian Collegiate Programming Contest**
+### 🥇 1st Place
 
-Qualified twice
+**Samsung Innovation Campus Hackathon**
+
+Team Echo · Echo App
 
 </td>
 <td align="center" width="33%">
 
-### 🏅 Honorable Mentions
-**Regional & National Contests**
+### 🏅 ECPC Finalist
 
-ECPC for Teens · ACPC Girls · IIOT
+**Egyptian Collegiate Programming Contest**
+
+Qualified for the finals
 
 </td>
 </tr>
 </table>
 
-**Other participation:** ACPC Girls · IEEExtreme 2025 (approximately 4,000th among 8,000 teams)
-
 </div>
+
+**Honorable Mentions:**
+- ECPC for Teens Finals 2024
+- ACPC Girls 2023
+- IIOT Egypt Finals 2023
+
+**Other participation:** IEEExtreme 2025
 
 ---
 
